@@ -1,0 +1,10 @@
+**Codebases**
+* [Client](https://github.com/med331/pcss-mini-project/wiki/Client)
+* [Server](https://github.com/med331/pcss-mini-project/wiki/Server)
+
+**Technical details**
+* [Blackjack Implementation](https://github.com/med331/pcss-mini-project/wiki/Blackjack-Implementation)
+* [Network Protocol](https://github.com/med331/pcss-mini-project/wiki/Network-Protocol)
+
+**Practical**
+* [Compiling and Contributing](https://github.com/med331/pcss-mini-project/wiki/Compiling-and-Contributing)
