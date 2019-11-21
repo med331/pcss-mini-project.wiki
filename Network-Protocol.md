@@ -1,4 +1,4 @@
-This page will detail the protocol used to facilitate communcication between the client- and server implementations.
+This page details the protocol used to facilitate communcication between the client- and server implementations.
 
 ## Technical run-down
 1. IP address: _`127.0.0.1`, aka "localhost"_
