@@ -7,7 +7,7 @@
 
 **Technical details**
 * [Blackjack Implementation](https://github.com/med331/pcss-mini-project/wiki/Blackjack-Implementation)
-* [Networking Protocol](https://github.com/med331/pcss-mini-project/wiki/Network-Protocol)
+* [Networking Protocol](https://github.com/med331/pcss-mini-project/wiki/Networking-Protocol)
 
 **Practical**
 * [Compiling and Contributing](https://github.com/med331/pcss-mini-project/wiki/Compiling-and-Contributing)
