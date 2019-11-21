@@ -1,0 +1,1 @@
+A mini project in Programming of Complex Software Systems @ Aalborg University. [code](https://github.com/med331/pcss-mini-project), [wiki index](https://github.com/med331/pcss-mini-project/wiki).
