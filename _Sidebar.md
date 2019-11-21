@@ -11,3 +11,4 @@
 
 **Practical**
 * [Compiling and Contributing](https://github.com/med331/pcss-mini-project/wiki/Compiling-and-Contributing)
+* [Various Diagrams](https://github.com/med331/pcss-mini-project/wiki/Various-Diagrams)
