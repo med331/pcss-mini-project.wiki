@@ -7,7 +7,7 @@ Welcome to the pcss-mini-project wiki! This page serves as an index of the wiki.
 
 **Technical details**
 * [Blackjack Implementation](https://github.com/med331/pcss-mini-project/wiki/Blackjack-Implementation)
-* [Netwrok Protocol](https://github.com/med331/pcss-mini-project/wiki/Network-Protocol)
+* [Network Protocol](https://github.com/med331/pcss-mini-project/wiki/Network-Protocol)
 
 **Practical**
 * [Compiling and Contributing](https://github.com/med331/pcss-mini-project/wiki/Compiling-and-Contributing)
